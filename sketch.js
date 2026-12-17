@@ -62,7 +62,7 @@ function setup() {
 }
 
 function mouseWheel(event) {
-  renderScale+= event.delta / 100
+  renderScale-= event.delta / 100
   background(20)
 }
 
