@@ -69,7 +69,7 @@ function mouseWheel(event) {
 function draw() {
   background(20, 20);
  // renderScale += 0.001
-  translate(200, 200);
+   translate(width/2, height/2);
 
   for (let stepsThisFrame = 0; stepsThisFrame < steps; stepsThisFrame++) {
     for (let i = 0; i < bodies.length; i++) {
