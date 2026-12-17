@@ -1,3 +1,4 @@
+const version = "1.0.1"
 let bodies = [];
 let renderScale = 10; 
 const steps = 1000;     
@@ -69,7 +70,7 @@ function mouseWheel(event) {
 function draw() {
   background(20, 20);
  // renderScale += 0.001
-   translate(width/2, height/2);
+  translate(width/2, height/2);
 
   for (let stepsThisFrame = 0; stepsThisFrame < steps; stepsThisFrame++) {
     for (let i = 0; i < bodies.length; i++) {
@@ -83,4 +84,6 @@ function draw() {
   for (let i = 0; i < bodies.length; i++) {
     bodies[i].display();
   }
+  translate(-width/2,- height/2);
+  text(version, 10, 10)
 }
